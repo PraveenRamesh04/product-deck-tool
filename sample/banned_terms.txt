@@ -1,0 +1,24 @@
+# Words that must not appear on slides, layouts or in speaker notes.
+# One word or regular expression per line, matched without regard to case.
+# Escape characters that mean something in a regular expression, for example C\+\+
+
+# Claims that nothing in the deck can back up
+guarantee
+world[- ]class
+best[- ]in[- ]class
+industry[- ]leading
+revolutionary
+game[- ]chang
+
+# Numbers presented as results belong in a sourced [CUSTOMER_METRIC]
+\d+(\.\d+)?\s?%
+\b\d+x (faster|more)\b
+
+# Drafting leftovers
+lorem ipsum
+\bTODO\b
+\bTBD\b
+
+# Personal contact details
+[\w.+-]+@[\w-]+\.[\w.]+
+\+?\d[\d ()-]{8,}\d

@@ -1,0 +1,36 @@
+{
+	"productName": "Loafline",
+	"wordmark": "loafline",
+	"logo": null,
+	"title": "Loafline product deck",
+	"subject": "Order and bake planning for small neighbourhood bakeries",
+	"author": "Loafline",
+	"output": "loafline-deck.pptx",
+	"palette": {
+		"dk1": "1F1B16",
+		"lt1": "FAF8F5",
+		"dk2": "69625A",
+		"lt2": "F1ECE4",
+		"accent1": "8F4A1D",
+		"accent2": "ECC179",
+		"accent3": "DB9C55",
+		"accent4": "C47C45",
+		"accent5": "7BA372",
+		"accent6": "B23A2E",
+		"hlink": "8F4A1D",
+		"folHlink": "74503C"
+	},
+	"roles": {
+		"Counter": "2D6A87",
+		"Head baker": "4A5897",
+		"Baker": "8F4A1D",
+		"Pastry": "87497A",
+		"Driver": "4B7539",
+		"Owner": "75601C"
+	},
+	"urls": {
+		"site": "https://loafline.example.com",
+		"demo": "https://loafline.example.com/demo",
+		"docs": "https://help.loafline.example.com"
+	}
+}

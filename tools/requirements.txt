@@ -1,0 +1,5 @@
+fonttools
+lxml
+numpy
+Pillow
+python-pptx

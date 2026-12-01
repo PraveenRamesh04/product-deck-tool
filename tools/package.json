@@ -1,0 +1,15 @@
+{
+  "name": "product-deck-tool",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Builds an editable PowerPoint product deck from a deck folder (node tools/build_deck.js sample)",
+  "scripts": {
+    "test": "node --test deck.test.js"
+  },
+  "dependencies": {
+    "@material-symbols/svg-400": "^0.48.2",
+    "pptxgenjs": "^3.12.0",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.5"
+  }
+}
